@@ -1,0 +1,1290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="theme-color" content="#EED202" />
+  <title>SPARK — Support Dog Info &amp; Contact</title>
+  <meta name="description" content="Information, handling guidance, Portuguese commands, and owner contacts for Spark (Golden-Lab Mix support dog)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f6f3;
+      --surface: #ffffff;
+      --text: #111111;
+      --muted: #444444;
+      --border: #d4d4cc;
+      --yellow: #EED202;
+      --yellow-soft: #fff9c4;
+      --red: #C81E1E;
+      --red-border: #D91E18;
+      --red-soft: #fef2f2;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+      --focus: #0b57d0;
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+      --radius: 14px;
+      --font-body: "Atkinson Hyperlegible", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-easy: "Lexend", "Atkinson Hyperlegible", Arial, sans-serif;
+    }
+
+    html {
+      font-size: 100%;
+      scroll-behavior: smooth;
+    }
+
+    html.a11y-hc-light {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --text: #000000;
+      --muted: #111111;
+      --border: #000000;
+      --yellow-soft: #fff275;
+      --red-soft: #ffe2e2;
+      --green-soft: #e2ffe9;
+      --shadow: none;
+    }
+
+    html.a11y-hc-dark {
+      --bg: #000000;
+      --surface: #121212;
+      --text: #ffffff;
+      --muted: #e5e5e5;
+      --border: #ffe600;
+      --yellow: #ffe600;
+      --yellow-soft: #262200;
+      --red: #ff4d4d;
+      --red-border: #ff4d4d;
+      --red-soft: #2a0a0a;
+      --green: #4ade80;
+      --green-soft: #072211;
+      --focus: #ffe600;
+      --shadow: none;
+    }
+
+    html.a11y-easy body {
+      font-family: var(--font-easy);
+      letter-spacing: 0.035em;
+      word-spacing: 0.1em;
+      line-height: 1.8;
+    }
+
+    html.a11y-links a {
+      text-decoration: underline !important;
+      text-decoration-thickness: 2px !important;
+      text-underline-offset: 3px !important;
+    }
+
+    html.a11y-motion,
+    html.a11y-motion *,
+    html.a11y-motion *::before,
+    html.a11y-motion *::after {
+      scroll-behavior: auto !important;
+      transition: none !important;
+      animation: none !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; animation: none !important; }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.55;
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: #000000;
+      color: #ffffff;
+      padding: 0.75rem 1rem;
+      font-weight: 700;
+      z-index: 1000;
+      border-radius: 0 0 8px 0;
+    }
+    .skip-link:focus {
+      left: 0;
+      outline: 3px solid var(--yellow);
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Sticky Top Toolbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--surface);
+      border-bottom: 3px solid var(--yellow);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0.55rem 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+    }
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--yellow);
+      border: 2px solid #000000;
+      display: inline-block;
+    }
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .lang-group {
+      display: inline-flex;
+      border: 2px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      padding: 0.35rem 0.7rem;
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-btn[aria-pressed="true"] {
+      background: var(--yellow);
+      color: #000000;
+    }
+
+    .a11y-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      border: 2px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text);
+      padding: 0.35rem 0.7rem;
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .a11y-toggle[aria-expanded="true"] {
+      background: #000000;
+      color: #ffffff;
+      border-color: #000000;
+    }
+    html.a11y-hc-dark .a11y-toggle[aria-expanded="true"] {
+      background: var(--yellow);
+      color: #000000;
+      border-color: var(--yellow);
+    }
+
+    /* Accessibility Drawer */
+    .a11y-panel {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0.85rem 0.9rem 1rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .a11y-panel[hidden] { display: none; }
+    .a11y-grid {
+      display: grid;
+      gap: 0.75rem;
+    }
+    .a11y-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.45rem;
+    }
+    .a11y-label {
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .a11y-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .chip-btn {
+      border: 2px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 0.32rem 0.65rem;
+      font: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .chip-btn[aria-pressed="true"] {
+      background: var(--yellow);
+      color: #000000;
+      border-color: #000000;
+    }
+    .chip-btn.reset-btn {
+      border-style: dashed;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 1rem 0.9rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.05rem;
+      box-shadow: var(--shadow);
+    }
+
+    /* Hero Card */
+    .hero {
+      padding: 0;
+      overflow: hidden;
+      border-color: #000000;
+    }
+    html.a11y-hc-dark .hero {
+      border-color: var(--yellow);
+    }
+    .hero-banner {
+      background: var(--yellow);
+      color: #000000;
+      padding: 0.85rem 1.05rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border-bottom: 2px solid #000000;
+    }
+    .hero-banner h1 {
+      margin: 0;
+      font-size: 2rem;
+      line-height: 1.05;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+    .hero-sub {
+      margin: 0.15rem 0 0;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+    .hero-badge {
+      background: #000000;
+      color: var(--yellow);
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .hero-body {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .photo-wrap {
+      width: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      background: var(--bg);
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .photo-fallback {
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    /* Callouts */
+    .callout-yellow {
+      background: var(--yellow-soft);
+      border: 2px solid #000000;
+      border-left: 8px solid var(--yellow);
+    }
+    html.a11y-hc-dark .callout-yellow {
+      border-color: var(--yellow);
+    }
+    .callout-red {
+      background: var(--red-soft);
+      border: 2px solid var(--red-border);
+      border-left: 8px solid var(--red-border);
+    }
+    .callout-title {
+      margin: 0 0 0.35rem;
+      font-size: 1.1rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    /* Headings */
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.25rem;
+      line-height: 1.25;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    h3 {
+      margin: 0.8rem 0 0.35rem;
+      font-size: 1.02rem;
+    }
+    p { margin: 0 0 0.6rem; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 0.3rem 0 0;
+      padding-left: 1.25rem;
+    }
+    li { margin-bottom: 0.38rem; }
+    li:last-child { margin-bottom: 0; }
+
+    /* Contact Cards & Buttons */
+    .contact-group {
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 0.85rem;
+      margin-top: 0.65rem;
+      background: var(--bg);
+    }
+    .contact-group:first-of-type { margin-top: 0; }
+    .contact-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.25rem;
+      margin-bottom: 0.6rem;
+    }
+    .contact-name {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .contact-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      background: var(--yellow);
+      color: #000000;
+      border: 1px solid #000000;
+    }
+    .btn-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.38rem;
+      text-decoration: none;
+      font: inherit;
+      font-weight: 700;
+      font-size: 0.96rem;
+      padding: 0.72rem 0.65rem;
+      border-radius: 10px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      text-align: center;
+      min-height: 48px;
+    }
+    .btn-call {
+      background: var(--red);
+      color: #ffffff;
+    }
+    html.a11y-hc-dark .btn-call {
+      color: #000000;
+    }
+    .btn-wa {
+      background: #166534;
+      color: #ffffff;
+    }
+    html.a11y-hc-dark .btn-wa {
+      background: #4ade80;
+      color: #000000;
+    }
+    .btn-sms {
+      background: #000000;
+      color: var(--yellow);
+      border-color: #000000;
+    }
+    html.a11y-hc-dark .btn-sms {
+      background: var(--yellow);
+      color: #000000;
+    }
+    .btn-mail {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-neutral {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--text);
+      width: 100%;
+    }
+    .btn-emergency {
+      background: var(--red);
+      color: #ffffff;
+      width: 100%;
+      margin-top: 0.5rem;
+    }
+    html.a11y-hc-dark .btn-emergency {
+      color: #000000;
+    }
+    .plain-contact {
+      margin: 0.55rem 0 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      word-break: break-word;
+    }
+
+    /* Quick Stats Grid */
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.55rem;
+    }
+    .fact-box {
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 0.55rem 0.7rem;
+      background: var(--bg);
+    }
+    .fact-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .fact-value {
+      display: block;
+      font-weight: 700;
+      font-size: 0.98rem;
+      margin-top: 0.1rem;
+      word-break: break-word;
+    }
+    .fact-box.full {
+      grid-column: 1 / -1;
+    }
+
+    /* Commands List */
+    .cmd-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+    .cmd-item {
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 0.65rem 0.8rem;
+      background: var(--bg);
+    }
+    .cmd-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.35rem 0.6rem;
+      margin-bottom: 0.2rem;
+    }
+    .cmd-word {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .cmd-pron {
+      font-size: 0.84rem;
+      font-weight: 700;
+      background: var(--yellow-soft);
+      color: var(--text);
+      border: 1px solid #000000;
+      border-radius: 6px;
+      padding: 0.08rem 0.42rem;
+    }
+    html.a11y-hc-dark .cmd-pron {
+      border-color: var(--yellow);
+    }
+    .cmd-meaning {
+      font-size: 0.94rem;
+      margin: 0;
+    }
+
+    /* Toxic Foods Grid */
+    .toxic-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+    .toxic-item {
+      background: var(--red-soft);
+      border: 1px solid var(--red-border);
+      border-radius: 8px;
+      padding: 0.45rem 0.65rem;
+      font-size: 0.92rem;
+    }
+
+    /* Vet Clinics */
+    .clinic-card {
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 0.8rem;
+      background: var(--bg);
+      margin-bottom: 0.65rem;
+    }
+    .clinic-actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.45rem;
+      margin-top: 0.55rem;
+    }
+    .map-frame-wrap {
+      margin-top: 0.7rem;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+    }
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 300px;
+      border: 0;
+      display: block;
+    }
+
+    /* Quick Jump Chips */
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .quick-nav a {
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      padding: 0.28rem 0.65rem;
+    }
+
+    .small-note {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding: 0.5rem 0 1rem;
+    }
+
+    @media (max-width: 400px) {
+      .btn-grid,
+      .facts-grid,
+      .clinic-actions {
+        grid-template-columns: 1fr;
+      }
+      .hero-banner h1 { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" id="skip-link">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-mini" aria-label="Spark info page">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>SPARK</span>
+      </div>
+      <div class="topbar-controls">
+        <nav class="lang-group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" id="btn-lang-en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" id="btn-lang-pt" aria-pressed="false">PT</button>
+        </nav>
+        <button type="button" class="a11y-toggle" id="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel">
+          <span aria-hidden="true">Aa</span>
+          <span id="a11y-btn-label">Display</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="a11y-panel" id="a11y-panel" hidden>
+      <div class="a11y-grid">
+        <div class="a11y-row">
+          <span class="a11y-label" id="lbl-size">Text Size</span>
+          <div class="a11y-btns" role="group" aria-labelledby="lbl-size">
+            <button type="button" class="chip-btn" data-size="100" aria-pressed="true">100%</button>
+            <button type="button" class="chip-btn" data-size="118" aria-pressed="false">118%</button>
+            <button type="button" class="chip-btn" data-size="135" aria-pressed="false">135%</button>
+          </div>
+        </div>
+        <div class="a11y-row">
+          <span class="a11y-label" id="lbl-contrast">Contrast</span>
+          <div class="a11y-btns" role="group" aria-labelledby="lbl-contrast">
+            <button type="button" class="chip-btn" data-contrast="default" aria-pressed="true" id="btn-c-default">Standard</button>
+            <button type="button" class="chip-btn" data-contrast="hc-light" aria-pressed="false" id="btn-c-light">High Light</button>
+            <button type="button" class="chip-btn" data-contrast="hc-dark" aria-pressed="false" id="btn-c-dark">High Dark</button>
+          </div>
+        </div>
+        <div class="a11y-row">
+          <span class="a11y-label" id="lbl-reading">Reading Aid</span>
+          <div class="a11y-btns">
+            <button type="button" class="chip-btn" id="btn-easy" aria-pressed="false">Easy Read Font</button>
+            <button type="button" class="chip-btn" id="btn-links" aria-pressed="false">Underline Links</button>
+            <button type="button" class="chip-btn" id="btn-motion" aria-pressed="false">Reduce Motion</button>
+            <button type="button" class="chip-btn reset-btn" id="btn-reset">Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="live-status" class="skip-link" aria-live="polite" style="position:fixed; left:-9999px;"></div>
+
+    <noscript>
+      <section class="card callout-yellow">
+        <h2 class="callout-title">⚠️ JavaScript Required for Contact Buttons</h2>
+        <p>This page hides raw phone numbers and emails from automated spam bots using lightweight browser code. Please enable JavaScript, or ask a local vet clinic in Ponta Delgada to scan Spark's SIAC microchip.</p>
+      </section>
+    </noscript>
+
+    <!-- App container populated cleanly by JS -->
+    <div id="app" style="display:flex; flex-direction:column; gap:1rem;"></div>
+  </main>
+
+  <footer id="footer"></footer>
+
+  <script>
+    (function () {
+      // === EDITABLE SETTINGS ===
+      // Replace "MICROCHIP_ID_HERE" with Spark's actual SIAC microchip number (or set to "" to hide it).
+      const MICROCHIP_ID = "";
+      const PHOTO_FILE = "spark.jpg";
+
+      // Lightweight bot-protection helper (prevents plain-text phone/email scraping in public repo)
+      const rev = (parts) => parts.map((s) => [...s].reverse().join("")).join("");
+      const AT = String.fromCharCode(64);
+      const fmtPT = (p) => p.replace(/^(\+\d{3})(\d{3})(\d{3})(\d{3})$/, "$1 $2 $3 $4");
+
+      const CONTACTS = {
+        primary: {
+          phone: rev(["3+", "15", "69", "62", "45", "21", "2"]),         // +351962654122
+          email: rev(["ajhp", "raun", "90oi", "3"]) + AT + rev(["amg", "li", "moc."])
+        },
+        secondary: {
+          name: "Maria Eduarda",
+          phone: rev(["3+", "15", "29", "67", "05", "73", "9"]),         // +351927650379
+          email: rev(["airam", "98.", "rep.", "arie"]) + AT + rev(["amg", "li", "moc."])
+        }
+      };
+
+      // Dynamic age calculator from March 4, 2021
+      function getAgeYears() {
+        const dob = new Date(2021, 2, 4);
+        const now = new Date();
+        let years = now.getFullYear() - dob.getFullYear();
+        const m = now.getMonth() - dob.getMonth();
+        if (m < 0 || (m === 0 && now.getDate() < dob.getDate())) years--;
+        return Math.max(0, years);
+      }
+
+      const AGE = getAgeYears();
+
+      const DATA = {
+        en: {
+          htmlLang: "en",
+          title: "SPARK — Support Dog Info & Contact",
+          skip: "Skip to main content",
+          displayBtn: "Display",
+          a11y: {
+            size: "Text Size",
+            contrast: "Contrast",
+            cDefault: "Standard",
+            cLight: "High Light",
+            cDark: "High Dark",
+            reading: "Reading Aid",
+            easy: "Easy Read Font",
+            links: "Underline Links",
+            motion: "Reduce Motion",
+            reset: "Reset"
+          },
+          switchedMsg: "Language set to English.",
+          heroSub: "Golden-Lab Mix · Trained Support Dog",
+          heroBadge: "NO UNSOLICITED TOUCH",
+          photoAlt: "Photo of Spark, a Golden Retriever and Labrador mix support dog",
+          photoMissing: "Add your photo as spark.jpg in the same GitHub folder.",
+          quickNav: [
+            { href: "#contact", label: "Contacts" },
+            { href: "#handling", label: "Handling" },
+            { href: "#commands", label: "Commands" },
+            { href: "#food", label: "Food & Safety" },
+            { href: "#vet", label: "Emergency & Vet" }
+          ],
+          emergencyTitle: "🚨 If Spark Is Wearing His Red (!) Patch",
+          emergencyBody: "A red warning triangle patch means his handler may need urgent help. <strong>Follow Spark right away</strong> and call <strong>112</strong> (EU/Portugal Emergency) if someone is unresponsive or distressed.",
+          emergencyBtn: "Call 112 (Emergency)",
+          contactTitle: "📞 Found Spark? Contact Us Immediately",
+          contactSub: "Please keep him calm and safe nearby while you reach out.",
+          primaryLabel: "Paulo Januário",
+          primaryTag: "Call first",
+          secondaryLabel: "Maria Eduarda (Wife / Secondary)",
+          secondaryTag: "Backup",
+          btnCall: "Call",
+          btnWa: "WhatsApp",
+          btnSms: "SMS",
+          btnMail: "Email",
+          prefillMsg: "Hi! I found Spark and saw your contact information. Awaiting your contact!",
+          prefillSubject: "I found Spark!",
+          idTitle: "🐾 Quick ID Details",
+          facts: [
+            { label: "Name", value: "Spark" },
+            { label: "Breed", value: "Golden-Lab Mix" },
+            { label: "Born / Age", value: `March 4, 2021 (${AGE} yrs)` },
+            { label: "Sex / Neutered", value: "Male · Neutered" },
+            {
+              label: "Microchip (Portugal — SIAC)",
+              value: MICROCHIP_ID && MICROCHIP_ID !== "MICROCHIP_ID_HERE"
+                ? `Yes · ID: ${MICROCHIP_ID}`
+                : "Yes · Registered in Portugal (SIAC)",
+              full: true
+            }
+          ],
+          handlingTitle: "⚠️ Handling & Behavior",
+          dontHeading: "Please DO NOT:",
+          donts: [
+            "<strong>Grab his tail</strong>",
+            "<strong>Spank or hit him</strong> (he does not bite, but will growl/snarl)",
+            "<strong>Drag him</strong> forcibly by his collar or harness"
+          ],
+          calmHeading: "What Helps Keep Spark Calm:",
+          calms: [
+            "Use <strong>clear, calm communication</strong> and <strong>slow movements</strong>.",
+            "<strong>Squeaky toys</strong> and chew toys help soothe him.",
+            "Gentle petting and <strong>massaging behind his ears</strong> are comforting.",
+            "If scared or anxious, he often <strong>offers his paw</strong> to hold and caress gently."
+          ],
+          cmdTitle: "🗣️ Commands Spark Knows (Portuguese Only)",
+          cmdIntro: "Spark responds to <strong>Portuguese commands only</strong>. Say the bold word using the pronunciation hint so he recognizes it:",
+          commands: [
+            { word: "Spark", pron: "SPARK", meaning: "His name — he recognizes it and looks to you." },
+            { word: "Aqui", pron: "ah-KEE", meaning: "Come here / recall." },
+            { word: "Senta", pron: "SEN-tuh", meaning: "Sit." },
+            { word: "Fica", pron: "FEE-kuh", meaning: "Stay / wait." },
+            { word: "Para o outro lado", pron: "prah OH-troo LAH-doo", meaning: "Go to the other side (of the street, car, etc.)." },
+            { word: "Para dentro (pointing)", pron: "prah DEN-troo", meaning: "Go inside / further in (sidewalk, house, or car depending on context)." },
+            { word: "Pula (pointing)", pron: "POO-luh", meaning: "Jump onto where you point." },
+            { word: "Come", pron: "KOH-muh", meaning: "Eat / drink." },
+            { word: "Vai fazer xixi", pron: "vy fah-ZEHR shee-SHEE", meaning: "Go pee/poop outside (sometimes needs company to feel safe)." },
+            { word: "O que é que tu queres?", pron: "oo kehk too KEH-rish", meaning: "“What do you want?” — he answers using context: points to a faucet (thirsty), bowl (hungry), door (bathroom), or straight at a treat." },
+            { word: "Brinquedo / Onde está o brinquedo? / Vai buscar o brinquedo", pron: "breen-KEH-doo / OND shtah oo breen-KEH-doo / vy boosh-KAR oo breen-KEH-doo", meaning: "Tells him to find and safekeep his toy (he enjoys hunting for it like hide-and-seek)." }
+          ],
+          foodTitle: "❤️ Likes, Treats & Food Safety",
+          likesList: [
+            "Loves <strong>sitting on a lap</strong> for a while and getting petting plus <strong>back and belly scratches</strong>.",
+            "Loves toys, though he's taught to <strong>keep them himself</strong> — if you throw a ball he'll chase it, but usually keeps it or drops it near his resting spot.",
+            "Likes most <em>dog-safe</em> human food or wet pet food. Somewhat picky: he may ignore a french fry if he smells chicken nuggets nearby, only accepting it once the better option is gone.",
+            "<strong>Known allergies:</strong> None."
+          ],
+          toxicHeading: "🚫 DO NOT FEED TO DOGS (Toxic / Harmful)",
+          toxicNote: "Even with no known allergies, please avoid giving Spark any food without asking — especially these common human foods harmful to dogs:",
+          toxics: [
+            "<strong>Chocolate &amp; cocoa</strong> (especially dark/baking chocolate)",
+            "<strong>Grapes &amp; raisins</strong> (even small amounts can cause kidney failure)",
+            "<strong>Xylitol</strong> (sweetener in sugar-free gum, sweets, some peanut butters &amp; toothpaste)",
+            "<strong>Onions, garlic, leeks &amp; chives</strong> (raw, cooked, or powdered)",
+            "<strong>Macadamia nuts</strong> (and excessive fatty nuts)",
+            "<strong>Coffee, tea &amp; caffeine</strong> / energy drinks",
+            "<strong>Alcohol &amp; raw yeast dough</strong>",
+            "<strong>Cooked bones</strong> (can splinter and injure mouth or gut)",
+            "<strong>Very salty or fatty scraps</strong> (e.g., bacon, cured meats, heavy grease)"
+          ],
+          vetTitle: "🏥 Family Vet & Nearby Clinics (Ponta Delgada)",
+          vetPrimaryName: "Centro Médico Veterinário da Mãe de Deus",
+          vetPrimaryNote: "Spark's usual family clinic",
+          vetPrimaryAddr: "Rua da Mãe de Deus 62, 9500-181 Ponta Delgada",
+          vetPrimaryPhone: "+351296630070",
+          vetPrimaryMap: "https://www.google.com/maps/place/Centro+M%C3%A9dico+Veterin%C3%A1rio+M%C3%A3e+de+Deus/@37.7445656,-25.6593831,19.69z/data=!4m6!3m5!1s0xb5cd5a3198e8b87:0xa1ff2c713b3ebfa8!8m2!3d37.7447908!4d-25.6587754!16s%2Fg%2F11h4qlyw88?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+          vetAltName: "Clínica Veterinária do Pópulo (24h Emergency)",
+          vetAltNote: "Alternative 24h emergency line in Ponta Delgada",
+          vetAltAddr: "Rua de São Caetano, 40 Livramento, 9500-613 Ponta Delgada",
+          vetAltPhone: "+351296642330",
+          vetAltMap: "https://www.google.com/maps/search/?api=1&query=Clinica+Veterinaria+do+Populo+Rua+de+Sao+Caetano+40+Livramento+Ponta+Delgada",
+          btnOpenMaps: "Open in Maps",
+          btnCallClinic: "Call Clinic",
+          btnNearbySearch: "Find Nearest Vet Clinics (Google Maps)",
+          nearbyUrl: "https://www.google.com/maps/search/?api=1&query=veterinary+clinic+Ponta+Delgada+Azores",
+          btnShowMap: "Load Interactive Nearby Clinics Map",
+          btnHideMap: "Hide Map",
+          mapPrivacyNote: "Map loads Google Maps only when tapped (saves mobile data).",
+          mapTitle: "Veterinary clinics in Ponta Delgada, São Miguel",
+          footerText: "Thank you for helping keep Spark safe · São Miguel, Azores"
+        },
+
+        pt: {
+          htmlLang: "pt-PT",
+          title: "SPARK — Informação e Contactos (Cão de Apoio)",
+          skip: "Ir para o conteúdo principal",
+          displayBtn: "Visualização",
+          a11y: {
+            size: "Tamanho do Texto",
+            contrast: "Contraste",
+            cDefault: "Normal",
+            cLight: "Alto Claro",
+            cDark: "Alto Escuro",
+            reading: "Apoio à Leitura",
+            easy: "Letra Fácil",
+            links: "Sublinhar Links",
+            motion: "Reduzir Movimento",
+            reset: "Repor"
+          },
+          switchedMsg: "Idioma alterado para Português.",
+          heroSub: "Cruzamento Golden-Labrador · Cão de Apoio Treinado",
+          heroBadge: "NÃO TOCAR SEM PEDIR",
+          photoAlt: "Fotografia do Spark, cão de apoio cruzamento de Golden Retriever e Labrador",
+          photoMissing: "Adicione a fotografia como spark.jpg na mesma pasta do GitHub.",
+          quickNav: [
+            { href: "#contact", label: "Contactos" },
+            { href: "#handling", label: "Cuidados" },
+            { href: "#commands", label: "Comandos" },
+            { href: "#food", label: "Alimentação" },
+            { href: "#vet", label: "Emergência / Vet" }
+          ],
+          emergencyTitle: "🚨 Se o Spark Tiver o Emblema Vermelho (!)",
+          emergencyBody: "Um emblema vermelho com triângulo de aviso indica que o tutor pode precisar de ajuda urgente. <strong>Siga o Spark de imediato</strong> e ligue <strong>112</strong> se alguém estiver inconsciente ou em dificuldade.",
+          emergencyBtn: "Ligar 112 (Emergência)",
+          contactTitle: "📞 Encontrou o Spark? Contacte-nos Já",
+          contactSub: "Por favor, mantenha-o calmo e em segurança por perto enquanto fala connosco.",
+          primaryLabel: "Contacto Principal (Tutor)",
+          primaryTag: "Ligar primeiro",
+          secondaryLabel: "Maria Eduarda (Esposa / Alternativo)",
+          secondaryTag: "Alternativo",
+          btnCall: "Ligar",
+          btnWa: "WhatsApp",
+          btnSms: "SMS",
+          btnMail: "Email",
+          prefillMsg: "Olá! Encontrei o Spark e vi os seus dados de contacto. Aguardo o seu contacto!",
+          prefillSubject: "Encontrei o Spark!",
+          idTitle: "🐾 Identificação Rápida",
+          facts: [
+            { label: "Nome", value: "Spark" },
+            { label: "Raça", value: "Cruzamento Golden-Labrador" },
+            { label: "Nascimento / Idade", value: `4 de março de 2021 (${AGE} anos)` },
+            { label: "Sexo / Castrado", value: "Macho · Castrado" },
+            {
+              label: "Microchip (Portugal — SIAC)",
+              value: MICROCHIP_ID && MICROCHIP_ID !== "MICROCHIP_ID_HERE"
+                ? `Sim · ID: ${MICROCHIP_ID}`
+                : "Sim · Registado em Portugal (SIAC)",
+              full: true
+            }
+          ],
+          handlingTitle: "⚠️ Cuidados e Comportamento",
+          dontHeading: "Por favor, NÃO:",
+          donts: [
+            "<strong>Agarre a cauda</strong>",
+            "<strong>Bata ou palmade</strong> (não morde, mas rosna)",
+            "<strong>Arraste</strong> o Spark à força pela coleira ou arnês"
+          ],
+          calmHeading: "O que Acalma o Spark:",
+          calms: [
+            "Fale com <strong>calma e clareza</strong>, fazendo <strong>movimentos lentos</strong>.",
+            "<strong>Brinquedos que apitam</strong> e de roer ajudam-no a relaxar.",
+            "Festas suaves e <strong>massajar atrás das orelhas</strong> acalmam-no.",
+            "Se estiver assustado ou ansioso, costuma <strong>dar a pata</strong> para lhe segurarem e fazerem festas."
+          ],
+          cmdTitle: "🗣️ Comandos que o Spark Conhece (Português)",
+          cmdIntro: "O Spark responde apenas a <strong>comandos em português</strong>:",
+          commands: [
+            { word: "Spark", pron: "", meaning: "O nome dele — reconhece-o e olha para si." },
+            { word: "Aqui", pron: "", meaning: "Chamar / vir ter consigo." },
+            { word: "Senta", pron: "", meaning: "Sentar." },
+            { word: "Fica", pron: "", meaning: "Ficar / esperar." },
+            { word: "Para o outro lado", pron: "", meaning: "Ir para o outro lado (da rua, do carro, etc.)." },
+            { word: "Para dentro (a apontar)", pron: "", meaning: "Ir para dentro / mais para o passeio, casa ou carro (percebe pelo contexto)." },
+            { word: "Pula (a apontar)", pron: "", meaning: "Saltar para onde estiver a apontar." },
+            { word: "Come", pron: "", meaning: "Comer / beber." },
+            { word: "Vai fazer xixi", pron: "", meaning: "Ir fazer necessidades na rua (às vezes precisa de companhia para se sentir seguro)." },
+            { word: "O que é que tu queres?", pron: "", meaning: "Ele responde pelo contexto: aponta para a torneira (sede), tigela (fome), porta (rua/xixi) ou com o focinho direto para um petisco." },
+            { word: "Brinquedo / Onde está o brinquedo? / Vai buscar o brinquedo", pron: "", meaning: "Indica-lhe para procurar e guardar o brinquedo (ele adora esta brincadeira estilo escondidas)." }
+          ],
+          foodTitle: "❤️ Do que Gosta, Petiscos e Segurança Alimentar",
+          likesList: [
+            "Adora <strong>sentar-se ao colo</strong> durante algum tempo e receber festas nas <strong>costas e na barriga</strong>.",
+            "Adora brinquedos, mas aprendeu a <strong>tomar conta deles sozinho</strong> — se atirar uma bola ele corre atrás dela, mas normalmente não a devolve ou deixa-a perto do sítio onde descansa.",
+            "Aceita a maioria da comida humana <em>segura para cães</em> ou comida húmida. É algo esquisito: pode recusar uma batata frita se cheirar um nugget por perto, só a comendo quando o melhor desaparece.",
+            "<strong>Alergias conhecidas:</strong> Nenhuma."
+          ],
+          toxicHeading: "🚫 NÃO DAR A CÃES (Tóxico / Perigoso)",
+          toxicNote: "Mesmo sem alergias conhecidas, por favor não lhe dê comida sem perguntar — e evite sempre estes alimentos comuns perigosos para cães:",
+          toxics: [
+            "<strong>Chocolate e cacau</strong> (especialmente chocolate negro / culinário)",
+            "<strong>Uvas e passas</strong> (mesmo pequenas quantidades podem causar falência renal)",
+            "<strong>Xilitol</strong> (adoçante em pastilhas sem açúcar, rebuçados, algumas manteigas de amendoim e pasta de dentes)",
+            "<strong>Cebola, alho, alho-francês e cebolinho</strong> (crus, cozinhados ou em pó)",
+            "<strong>Nozes de macadâmia</strong> (e frutos secos muito gordurosos)",
+            "<strong>Café, chá e cafeína</strong> / bebidas energéticas",
+            "<strong>Álcool e massa crua com fermento</strong>",
+            "<strong>Ossos cozinhados</strong> (podem estilhaçar e ferir a boca ou intestino)",
+            "<strong>Restos muito salgados ou gordurosos</strong> (ex.: bacon, enchidos, gorduras)"
+          ],
+          vetTitle: "🏥 Veterinário Habitual e Clínicas Próximas (Ponta Delgada)",
+          vetPrimaryName: "Centro Médico Veterinário da Mãe de Deus",
+          vetPrimaryNote: "Clínica habitual da família do Spark",
+          vetPrimaryAddr: "Rua da Mãe de Deus 62, 9500-181 Ponta Delgada",
+          vetPrimaryPhone: "+351296630070",
+          vetPrimaryMap: "https://www.google.com/maps/place/Centro+M%C3%A9dico+Veterin%C3%A1rio+M%C3%A3e+de+Deus/@37.7445656,-25.6593831,19.69z/data=!4m6!3m5!1s0xb5cd5a3198e8b87:0xa1ff2c713b3ebfa8!8m2!3d37.7447908!4d-25.6587754!16s%2Fg%2F11h4qlyw88?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+          vetAltName: "Clínica Veterinária do Pópulo (Urgências 24h)",
+          vetAltNote: "Alternativa com linha de urgência 24h em Ponta Delgada",
+          vetAltAddr: "Rua de São Caetano, 40 Livramento, 9500-613 Ponta Delgada",
+          vetAltPhone: "+351296642330",
+          vetAltMap: "https://www.google.com/maps/search/?api=1&query=Clinica+Veterinaria+do+Populo+Rua+de+Sao+Caetano+40+Livramento+Ponta+Delgada",
+          btnOpenMaps: "Abrir no Mapa",
+          btnCallClinic: "Ligar à Clínica",
+          btnNearbySearch: "Procurar Clínicas Mais Próximas (Google Maps)",
+          nearbyUrl: "https://www.google.com/maps/search/?api=1&query=clinica+veterinaria+Ponta+Delgada+Acores",
+          btnShowMap: "Carregar Mapa Interativo de Clínicas",
+          btnHideMap: "Esconder Mapa",
+          mapPrivacyNote: "O mapa do Google só é carregado ao tocar (poupa dados móveis).",
+          mapTitle: "Clínicas veterinárias em Ponta Delgada, São Miguel",
+          footerText: "Obrigado por ajudar a manter o Spark seguro · São Miguel, Açores"
+        }
+      };
+
+      let mapOpen = false;
+
+      function buildContactBlock(c, label, tag, t) {
+        const waDigits = c.phone.replace(/\D/g, "");
+        const msgEnc = encodeURIComponent(t.prefillMsg);
+        const subjEnc = encodeURIComponent(t.prefillSubject);
+        return `
+          <div class="contact-group">
+            <div class="contact-header">
+              <span class="contact-name">${label}</span>
+              <span class="contact-tag">${tag}</span>
+            </div>
+            <div class="btn-grid">
+              <a class="btn btn-call" href="tel:${c.phone}">📞 ${t.btnCall}</a>
+              <a class="btn btn-wa" href="https://wa.me/${waDigits}?text=${msgEnc}" target="_blank" rel="noopener noreferrer">💬 ${t.btnWa}</a>
+              <a class="btn btn-sms" href="sms:${c.phone}?body=${msgEnc}">✉️ ${t.btnSms}</a>
+              <a class="btn btn-mail" href="mailto:${c.email}?subject=${subjEnc}&body=${msgEnc}">@ ${t.btnMail}</a>
+            </div>
+            <p class="plain-contact">${fmtPT(c.phone)} · ${c.email}</p>
+          </div>
+        `;
+      }
+
+      function render(lang, announce = false) {
+        const t = DATA[lang];
+        document.documentElement.lang = t.htmlLang;
+        document.title = t.title;
+        document.getElementById("skip-link").textContent = t.skip;
+        document.getElementById("a11y-btn-label").textContent = t.displayBtn;
+        document.getElementById("lbl-size").textContent = t.a11y.size;
+        document.getElementById("lbl-contrast").textContent = t.a11y.contrast;
+        document.getElementById("btn-c-default").textContent = t.a11y.cDefault;
+        document.getElementById("btn-c-light").textContent = t.a11y.cLight;
+        document.getElementById("btn-c-dark").textContent = t.a11y.cDark;
+        document.getElementById("lbl-reading").textContent = t.a11y.reading;
+        document.getElementById("btn-easy").textContent = t.a11y.easy;
+        document.getElementById("btn-links").textContent = t.a11y.links;
+        document.getElementById("btn-motion").textContent = t.a11y.motion;
+        document.getElementById("btn-reset").textContent = t.a11y.reset;
+
+        document.getElementById("btn-lang-en").setAttribute("aria-pressed", String(lang === "en"));
+        document.getElementById("btn-lang-pt").setAttribute("aria-pressed", String(lang === "pt"));
+
+        const app = document.getElementById("app");
+        app.innerHTML = `
+          <section class="card hero" aria-label="Spark profile">
+            <div class="hero-banner">
+              <div>
+                <h1>SPARK</h1>
+                <p class="hero-sub">${t.heroSub}</p>
+              </div>
+              <span class="hero-badge">${t.heroBadge}</span>
+            </div>
+            <div class="hero-body">
+              <div class="photo-wrap" id="photo-wrap">
+                <img src="${PHOTO_FILE}" alt="${t.photoAlt}" id="spark-photo" />
+              </div>
+              <nav class="quick-nav" aria-label="Page sections">
+                ${t.quickNav.map((n) => `<a href="${n.href}">${n.label}</a>`).join("")}
+              </nav>
+            </div>
+          </section>
+
+          <section class="card" id="contact">
+            <h2>${t.contactTitle}</h2>
+            <p>${t.contactSub}</p>
+            ${buildContactBlock(CONTACTS.primary, t.primaryLabel, t.primaryTag, t)}
+            ${buildContactBlock(CONTACTS.secondary, t.secondaryLabel, t.secondaryTag, t)}
+          </section>
+
+          <section class="card callout-red" aria-label="Emergency notice">
+            <h2 class="callout-title">${t.emergencyTitle}</h2>
+            <p>${t.emergencyBody}</p>
+            <a class="btn btn-emergency" href="tel:112">🚨 ${t.emergencyBtn}</a>
+          </section>
+
+          <section class="card" id="id">
+            <h2>${t.idTitle}</h2>
+            <div class="facts-grid">
+              ${t.facts.map((f) => `
+                <div class="fact-box ${f.full ? "full" : ""}">
+                  <span class="fact-label">${f.label}</span>
+                  <span class="fact-value">${f.value}</span>
+                </div>
+              `).join("")}
+            </div>
+          </section>
+
+          <section class="card callout-yellow" id="handling">
+            <h2>${t.handlingTitle}</h2>
+            <h3>${t.dontHeading}</h3>
+            <ul>${t.donts.map((x) => `<li>${x}</li>`).join("")}</ul>
+            <h3>${t.calmHeading}</h3>
+            <ul>${t.calms.map((x) => `<li>${x}</li>`).join("")}</ul>
+          </section>
+
+          <section class="card" id="commands">
+            <h2>${t.cmdTitle}</h2>
+            <p>${t.cmdIntro}</p>
+            <div class="cmd-list">
+              ${t.commands.map((c) => `
+                <div class="cmd-item">
+                  <div class="cmd-top">
+                    <span class="cmd-word">“${c.word}”</span>
+                    ${c.pron ? `<span class="cmd-pron">${c.pron}</span>` : ""}
+                  </div>
+                  <p class="cmd-meaning">${c.meaning}</p>
+                </div>
+              `).join("")}
+            </div>
+          </section>
+
+          <section class="card" id="food">
+            <h2>${t.foodTitle}</h2>
+            <ul>${t.likesList.map((x) => `<li>${x}</li>`).join("")}</ul>
+            <h3>${t.toxicHeading}</h3>
+            <p class="small-note">${t.toxicNote}</p>
+            <div class="toxic-grid">
+              ${t.toxics.map((x) => `<div class="toxic-item">${x}</div>`).join("")}
+            </div>
+          </section>
+
+          <section class="card" id="vet">
+            <h2>${t.vetTitle}</h2>
+
+            <div class="clinic-card">
+              <strong>${t.vetPrimaryName}</strong><br />
+              <span class="small-note">${t.vetPrimaryNote} · ${t.vetPrimaryAddr}</span>
+              <div class="clinic-actions">
+                <a class="btn btn-call" href="tel:${t.vetPrimaryPhone}">📞 ${t.btnCallClinic}</a>
+                <a class="btn btn-neutral" href="${t.vetPrimaryMap}" target="_blank" rel="noopener noreferrer">🗺️ ${t.btnOpenMaps}</a>
+              </div>
+            </div>
+
+            <div class="clinic-card">
+              <strong>${t.vetAltName}</strong><br />
+              <span class="small-note">${t.vetAltNote} · ${t.vetAltAddr}</span>
+              <div class="clinic-actions">
+                <a class="btn btn-call" href="tel:${t.vetAltPhone}">📞 ${t.btnCallClinic}</a>
+                <a class="btn btn-neutral" href="${t.vetAltMap}" target="_blank" rel="noopener noreferrer">🗺️ ${t.btnOpenMaps}</a>
+              </div>
+            </div>
+
+            <a class="btn btn-neutral" href="${t.nearbyUrl}" target="_blank" rel="noopener noreferrer" style="margin-bottom:0.5rem;">📍 ${t.btnNearbySearch}</a>
+            <button type="button" class="btn btn-sms" id="btn-map-toggle" style="width:100%;" aria-expanded="${String(mapOpen)}">${mapOpen ? t.btnHideMap : t.btnShowMap}</button>
+            <p class="small-note" style="margin-top:0.35rem;">${t.mapPrivacyNote}</p>
+            <div id="map-slot"></div>
+          </section>
+        `;
+
+        document.getElementById("footer").textContent = t.footerText;
+
+        // Clean fallback if spark.jpg hasn't been uploaded yet
+        const img = document.getElementById("spark-photo");
+        img.addEventListener("error", () => {
+          document.getElementById("photo-wrap").innerHTML = `<div class="photo-fallback">🐾 ${t.photoMissing}</div>`;
+        });
+
+        // Lazy-load Google Maps embed only when tapped
+        const mapBtn = document.getElementById("btn-map-toggle");
+        const mapSlot = document.getElementById("map-slot");
+        const renderMap = () => {
+          if (mapOpen) {
+            mapSlot.innerHTML = `<div class="map-frame-wrap"><iframe title="${t.mapTitle}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://maps.google.com/maps?q=clinica+veterinaria+Ponta+Delgada+Acores&z=13&output=embed"></iframe></div>`;
+          } else {
+            mapSlot.innerHTML = "";
+          }
+          mapBtn.textContent = mapOpen ? t.btnHideMap : t.btnShowMap;
+          mapBtn.setAttribute("aria-expanded", String(mapOpen));
+        };
+        renderMap();
+        mapBtn.addEventListener("click", () => {
+          mapOpen = !mapOpen;
+          renderMap();
+        });
+
+        if (announce) {
+          document.getElementById("live-status").textContent = t.switchedMsg;
+        }
+      }
+
+      // Storage helpers (safe in private mode)
+      const savePref = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+      const getPref = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+      const delPref = (k) => { try { localStorage.removeItem(k); } catch {} };
+
+      // Language init (saved -> browser preference -> EN)
+      function detectLang() {
+        const saved = getPref("spark_lang");
+        if (saved === "en" || saved === "pt") return saved;
+        const prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+        return prefs.some((l) => l.toLowerCase().startsWith("pt")) ? "pt" : "en";
+      }
+
+      let currentLang = detectLang();
+      document.getElementById("btn-lang-en").addEventListener("click", () => {
+        currentLang = "en";
+        savePref("spark_lang", "en");
+        render("en", true);
+      });
+      document.getElementById("btn-lang-pt").addEventListener("click", () => {
+        currentLang = "pt";
+        savePref("spark_lang", "pt");
+        render("pt", true);
+      });
+
+      // Accessibility menu controls
+      const a11yToggle = document.getElementById("a11y-toggle");
+      const a11yPanel = document.getElementById("a11y-panel");
+      a11yToggle.addEventListener("click", () => {
+        const open = a11yPanel.hasAttribute("hidden");
+        if (open) a11yPanel.removeAttribute("hidden");
+        else a11yPanel.setAttribute("hidden", "");
+        a11yToggle.setAttribute("aria-expanded", String(open));
+      });
+
+      function applyA11y() {
+        const size = getPref("spark_size") || "100";
+        document.documentElement.style.fontSize = `${size}%`;
+        document.querySelectorAll("[data-size]").forEach((b) => {
+          b.setAttribute("aria-pressed", String(b.dataset.size === size));
+        });
+
+        const contrast = getPref("spark_contrast") || "default";
+        document.documentElement.classList.remove("a11y-hc-light", "a11y-hc-dark");
+        if (contrast === "hc-light") document.documentElement.classList.add("a11y-hc-light");
+        if (contrast === "hc-dark") document.documentElement.classList.add("a11y-hc-dark");
+        document.querySelectorAll("[data-contrast]").forEach((b) => {
+          b.setAttribute("aria-pressed", String(b.dataset.contrast === contrast));
+        });
+
+        const easy = getPref("spark_easy") === "1";
+        document.documentElement.classList.toggle("a11y-easy", easy);
+        document.getElementById("btn-easy").setAttribute("aria-pressed", String(easy));
+
+        const links = getPref("spark_links") === "1";
+        document.documentElement.classList.toggle("a11y-links", links);
+        document.getElementById("btn-links").setAttribute("aria-pressed", String(links));
+
+        const motion = getPref("spark_motion") === "1";
+        document.documentElement.classList.toggle("a11y-motion", motion);
+        document.getElementById("btn-motion").setAttribute("aria-pressed", String(motion));
+      }
+
+      document.querySelectorAll("[data-size]").forEach((b) => {
+        b.addEventListener("click", () => {
+          savePref("spark_size", b.dataset.size);
+          applyA11y();
+        });
+      });
+      document.querySelectorAll("[data-contrast]").forEach((b) => {
+        b.addEventListener("click", () => {
+          savePref("spark_contrast", b.dataset.contrast);
+          applyA11y();
+        });
+      });
+      ["easy", "links", "motion"].forEach((key) => {
+        document.getElementById(`btn-${key}`).addEventListener("click", () => {
+          savePref(`spark_${key}`, getPref(`spark_${key}`) === "1" ? "0" : "1");
+          applyA11y();
+        });
+      });
+      document.getElementById("btn-reset").addEventListener("click", () => {
+        ["spark_size", "spark_contrast", "spark_easy", "spark_links", "spark_motion"].forEach(delPref);
+        applyA11y();
+      });
+
+      applyA11y();
+      render(currentLang);
+    })();
+  </script>
+</body>
+</html>
